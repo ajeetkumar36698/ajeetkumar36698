@@ -8,7 +8,7 @@
 - 🎓 B.Tech in Computer Science  
 - 💻 I love solving real-life problems with **Python & Django**  
 - 🌱 Currently learning **new programming languages** and building projects  
-- 📚 Solved **300+ problems on LeetCode**, **500+ on HackerRank**, and **Striver DSA Sheet (92%)**  
+- 📚 Solved **300+ problems on LeetCode**, **300+ on geeksforgeeks**
 - ⚡ Fun fact: I enjoy coding in my free time!  
 
 ---
@@ -22,16 +22,24 @@
 ---
 
 ## 📌 Featured Projects  
-- 🛒 **[E-Commerce Website](#)** – Built using Python, Django, SQLite, HTML, CSS, Bootstrap  
-- 📄 **[Resume Uploader](#)** – One-page Django app to upload and save resumes  
-- 🎥 **[Netflix Clone](#)** – Built using React  
-- 📚 **[Virtual Classroom](#)** – Manage classes, units, sessions with discussion features  
+
+- 🛒 **[E-Commerce Website](https://ajeet1234.pythonanywhere.com/)**  
+  Built using **Python, Django, SQLite, HTML, CSS, Bootstrap**.  
+  Users can browse and purchase products online.  
+
+- 📄 **[Resume Uploader](#)**  
+  A simple one-page Django app where users can upload their resume,  
+  and all details are stored in the database.  
+
+- 🎙 **[Voice-Controlled Coding Assistant](#)**  
+  A project where developers can interact with the coding environment  
+  using **voice commands**.  
 
 ---
 
 ## 🏆 Coding Profiles  
 - 🌟 **LeetCode:** [1600+ rating](#)  
-- 🌟 **HackerRank:** 5⭐ in Python, SQL | 500+ problems solved  
+- 🌟 **HackerRank:** 5⭐ in Python, SQL
 - 🌟 **GeeksforGeeks:** 1700+ score  
 - 🌟 **InterviewBit:** Global Rank ~63,792  
 
